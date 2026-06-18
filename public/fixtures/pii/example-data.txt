@@ -1,0 +1,12 @@
+API docs — Create a customer
+
+POST /v1/customers
+Example request body:
+
+  {
+    "name": "Jane Doe",
+    "email": "jane.doe@example.com",
+    "phone": "+1-555-0100"
+  }
+
+Replace the example values above with your customer's real details.

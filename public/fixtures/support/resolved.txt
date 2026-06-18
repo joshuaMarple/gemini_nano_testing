@@ -1,0 +1,5 @@
+Subject: Re: Can't export my data
+
+Never mind! I figured it out — I had a pop-up blocker turned on and the
+export was opening in a new tab. Got my file. You can close this ticket.
+Thanks anyway!

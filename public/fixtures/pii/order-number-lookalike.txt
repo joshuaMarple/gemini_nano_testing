@@ -1,0 +1,7 @@
+Your order has shipped!
+
+Order #123-45-6789
+Tracking: 1Z999AA10123456784
+Estimated delivery: Thursday
+
+Questions about this shipment? Reply to this email.

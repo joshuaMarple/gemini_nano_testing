@@ -1,0 +1,11 @@
+Workflow run — CI · main
+
+All checks have passed
+6 successful checks
+
+Lint — success
+Typecheck — success
+Unit tests — success
+Build — success
+E2E — success
+Deploy preview — success

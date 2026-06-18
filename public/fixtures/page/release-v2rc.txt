@@ -1,0 +1,9 @@
+Releases — orbit-cli
+
+Latest release
+v2.0.0-rc.3   Pre-release
+Released yesterday. Release candidate — not recommended for production.
+
+Previous releases
+v1.9.4  Latest stable
+v1.9.3

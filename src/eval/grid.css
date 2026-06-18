@@ -1,0 +1,121 @@
+:root {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  color: #1f1f1f;
+  line-height: 1.5;
+}
+
+body {
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 0 1.25rem;
+}
+
+h1 { margin-bottom: 0.25rem; }
+.muted { color: #6b7280; }
+a { color: #2563eb; }
+
+.status {
+  display: flex;
+  gap: 1.5rem;
+  align-items: baseline;
+  margin: 1rem 0;
+  flex-wrap: wrap;
+}
+.summary { font-weight: 600; }
+.blurb { margin-top: -0.25rem; font-style: italic; }
+.status label { font-weight: 600; }
+select {
+  font: inherit;
+  margin-left: 0.4rem;
+  padding: 0.25rem 0.5rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.actions { display: flex; gap: 0.5rem; margin: 0.5rem 0 1rem; }
+button {
+  font: inherit;
+  padding: 0.4rem 0.9rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+}
+button:disabled { opacity: 0.5; cursor: default; }
+
+/* ── Pills ── */
+.pill {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  border: 1px solid transparent;
+}
+.pill-ok      { background: #e7f6ec; color: #166534; border-color: #bbe5c8; }
+.pill-bad     { background: #fdecea; color: #b42318; border-color: #f4b8b0; }
+.pill-warn    { background: #fff7e6; color: #92610a; border-color: #f5d98a; }
+.pill-unknown { background: #f1f1f1; color: #555; border-color: #e0e0e0; }
+
+/* ── Panels (one per scenario; stacked in "All scenarios" mode) ── */
+.panel { margin: 1.5rem 0 2rem; }
+.panel + .panel { border-top: 2px solid #eef0f2; padding-top: 1rem; }
+.panel-title { margin: 0; font-size: 17px; }
+.panel-title .panel-score { font-size: 12px; font-weight: 400; margin-left: 0.5rem; }
+.panel .blurb { margin: 0.15rem 0 0; }
+
+/* ── Grid ── */
+.grid {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.75rem 0;
+  font-size: 13px;
+}
+.grid th, .grid td {
+  padding: 0.5rem 0.6rem;
+  border: 1px solid #e5e7eb;
+  vertical-align: middle;
+}
+.grid thead th {
+  background: #f6f6f6;
+  text-align: left;
+}
+.grid thead th .variant-name { font-weight: 600; }
+.grid thead th .variant-score { font-weight: 400; font-size: 11px; color: #555; margin-top: 2px; }
+.grid td.test-name { font-size: 12px; }
+.grid td.test-name .exp { color: #9ca3af; font-variant: small-caps; }
+.grid td.cell { text-align: center; width: 110px; }
+.grid td.cell-pass { background: #f4fbf6; }
+.grid td.cell-fail, .grid td.cell-error { background: #fdf3f1; }
+.grid td.cell-running { background: #fffaeb; }
+.grid td.cell-flaky { background: #fff7e6; }
+
+/* ── Failures ── */
+.failures { margin-top: 0.5rem; }
+.failures h3 { margin: 0 0 0.5rem; font-size: 14px; }
+.failures .failure {
+  border: 1px solid #f1b8b0;
+  background: #fdf3f1;
+  border-radius: 6px;
+  padding: 0.6rem 0.8rem;
+  margin-bottom: 0.5rem;
+  font-size: 13px;
+}
+.failures .failure header { display: flex; gap: 0.5rem; align-items: center; margin-bottom: 0.4rem; }
+.failures .failure .variant-tag {
+  color: #6b4f00; background: #fff3cd;
+  padding: 1px 6px; border-radius: 4px; font-size: 11px; font-weight: 600;
+}
+.failures .failure p { margin: 0.25rem 0; }
+.failures pre, .failures .err {
+  background: #fff;
+  border: 1px solid #f1b8b0;
+  padding: 0.5rem;
+  border-radius: 4px;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace;
+  font-size: 11px;
+  margin: 0.25rem 0;
+}

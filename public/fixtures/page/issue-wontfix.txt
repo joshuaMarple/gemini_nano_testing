@@ -1,0 +1,7 @@
+Tooltip flickers on rapid hover · Issue #1290
+
+Closed as not planned  ·  closed by maintainer-bot 3 days ago
+Label: wontfix
+
+"Thanks for the report. This is expected behavior given the debounce
+design and we won't be changing it. Closing as wontfix."

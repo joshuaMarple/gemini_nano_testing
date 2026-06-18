@@ -1,0 +1,5 @@
+Quarterly retro notes
+
+The team agreed the new deploy pipeline cut release time roughly in half.
+Biggest remaining pain point is flaky integration tests. We'll spike on a
+test-sharding approach next sprint and revisit staffing in Q3.

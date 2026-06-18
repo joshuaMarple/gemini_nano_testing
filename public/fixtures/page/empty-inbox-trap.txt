@@ -1,0 +1,5 @@
+Messages
+
+No messages yet
+When someone sends you a message, it will appear here. You'll get a
+notification as soon as a new message arrives.

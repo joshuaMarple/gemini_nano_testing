@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gemini Nano — Refund-intent eval grid</title>
+    <link rel="stylesheet" href="./src/eval/grid.css" />
+  </head>
+  <body>
+    <h1>Gemini Nano eval grid</h1>
+    <p class="muted">
+      Each row is a labeled case. Each column is a prompt variant. Cells run
+      sequentially. The score per column is the pass rate against the
+      human-labeled ground truth; failures expand below with the model's
+      reasoning, evidence, and raw output for side-by-side debugging. Run each
+      case multiple times to surface non-determinism — a cell that's neither
+      all-pass nor all-fail (amber) is flaky.
+    </p>
+
+    <section class="status">
+      <label>Scenario:
+        <select id="scenario"></select>
+      </label>
+      <label>Runs/case:
+        <select id="runs"></select>
+      </label>
+      <div>Model: <span id="apiStatus" class="pill pill-unknown">checking…</span></div>
+      <div id="summary" class="summary">—</div>
+    </section>
+
+    <div class="actions">
+      <button type="button" id="runAll">Run grid</button>
+      <button type="button" id="stopBtn" disabled>Stop</button>
+      <button type="button" id="downloadCsv" disabled>Download CSV</button>
+    </div>
+
+    <div id="board"></div>
+
+    <script type="module" src="./src/eval/grid.ts"></script>
+  </body>
+</html>

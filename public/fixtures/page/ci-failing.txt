@@ -1,0 +1,10 @@
+Workflow run — CI · main
+
+Some checks were not successful
+5 successful, 1 failing
+
+Lint — success
+Typecheck — success
+Unit tests — FAILING — 2 tests failed
+Build — success
+E2E — success

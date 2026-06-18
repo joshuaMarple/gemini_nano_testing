@@ -1,0 +1,8 @@
+Docs — Understanding deployment states
+
+When a deployment completes successfully, the status changes to "Ready"
+and a green checkmark appears next to the commit. If a build fails, you'll
+see a red "Error" badge and the previous deployment stays live.
+
+This page explains what each state means. To view YOUR deployments, open
+the Deployments tab in your project.

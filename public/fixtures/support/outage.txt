@@ -1,0 +1,5 @@
+Subject: Checkout is completely down for all our customers
+
+Our entire storefront is returning 500 errors at checkout. No one can pay.
+We're losing orders every minute and our biggest sale of the year started
+an hour ago. We need someone on this NOW.

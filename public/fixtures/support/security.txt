@@ -1,0 +1,5 @@
+Subject: I think our account was hacked
+
+Someone changed our admin email and I'm getting password-reset alerts I
+didn't request. There are logins from a country we've never operated in.
+Please lock the account immediately.
